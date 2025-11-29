@@ -1,0 +1,6 @@
+id=magisk-u2jar
+name=(u2.jar) Server on Boot
+version=0.2.2
+versionCode=1751
+author=Bolone Sengkuni
+description=INFO: Port 9008 LISTEN ✅
